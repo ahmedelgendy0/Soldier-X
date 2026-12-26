@@ -146,3 +146,5 @@ Issues and pull requests are welcome, especially dead feeds, new sources and bet
 ## License
 
 [MIT](LICENSE) (c) 2026 Ahmed Elgendy. Articles belong to their publishers.
+MITRE ATT&CK is a registered trademark of The MITRE Corporation.
+This project is not affiliated with MITRE, CISA, NIST or any listed source.
